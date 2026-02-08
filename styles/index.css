@@ -1,0 +1,147 @@
+:root {
+  --cv-primary: #0f4c5c;
+  --cv-text: #1f2933;
+  --cv-muted: #52606d;
+  --cv-border: #d9e2ec;
+}
+
+.slidev-layout.cv-page {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  padding: 7mm 9mm;
+  color: var(--cv-text);
+  background: #ffffff;
+  font-size: 7.8pt;
+  line-height: 1.2;
+}
+
+.cv-header-block {
+  display: grid;
+  grid-template-columns: 24mm 1fr;
+  align-items: start;
+  gap: 4mm;
+  margin-bottom: 2.4mm;
+}
+
+.cv-photo-frame {
+  width: 24mm;
+  height: 30mm;
+  border: 1px solid var(--cv-border);
+  border-radius: 3px;
+  overflow: hidden;
+  background: #f7f9fc;
+}
+
+.cv-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cv-name {
+  margin: 0;
+  color: var(--cv-primary);
+  font-size: 13.8pt;
+  font-weight: 700;
+  line-height: 1.06;
+}
+
+.cv-role {
+  margin: 0.7mm 0 0;
+  font-size: 8pt;
+  color: var(--cv-muted);
+}
+
+.cv-contact-list {
+  margin: 1mm 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 6.5pt;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5mm 1.8mm;
+}
+
+.cv-contact-list li span {
+  color: var(--cv-primary);
+  font-weight: 600;
+  margin-right: 0.8mm;
+}
+
+.cv-section-shell {
+  height: 100%;
+}
+
+.cv-section-header {
+  margin: 0 0 2.2mm;
+  border-bottom: 1px solid var(--cv-border);
+  padding-bottom: 1.2mm;
+}
+
+.cv-section-title {
+  margin: 0;
+  font-size: 9pt;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  color: var(--cv-primary);
+}
+
+.cv-content h3,
+.cv-content h4 {
+  margin: 0 0 0.5mm;
+  color: var(--cv-text);
+}
+
+.cv-content h3 {
+  margin-top: 1.3mm;
+  font-size: 7.8pt;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  color: var(--cv-primary);
+}
+
+.cv-content h4 {
+  margin-top: 0.9mm;
+  font-size: 7.6pt;
+}
+
+.cv-content p {
+  margin: 0 0 0.4mm;
+  color: var(--cv-muted);
+}
+
+.cv-content ul {
+  margin: 0 0 0.8mm;
+  padding-left: 3.2mm;
+}
+
+.cv-content li {
+  margin-bottom: 0.35mm;
+}
+
+.cv-content em {
+  display: block;
+  margin-bottom: 0.4mm;
+  font-size: 6.7pt;
+  color: var(--cv-muted);
+}
+
+.cv-two-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4mm;
+}
+
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+@media print {
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

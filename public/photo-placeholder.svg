@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 450" role="img" aria-labelledby="title desc">
+  <title id="title">Photo placeholder</title>
+  <desc id="desc">Placeholder image for profile photo</desc>
+  <rect width="360" height="450" fill="#e4e7eb" />
+  <circle cx="180" cy="158" r="72" fill="#cbd2d9" />
+  <path d="M 74 366 C 96 285 264 285 286 366" fill="#cbd2d9" />
+</svg>
